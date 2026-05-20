@@ -1,0 +1,26 @@
+# 环境变量
+.env
+*.env
+
+# 日志文件
+logs/
+*.log
+
+# 报告文件
+reports/
+*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+.venv/
+.idea/
+.vscode/
+
+# 数据文件
+data/cache/
+*.csv
+*.xlsx
